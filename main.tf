@@ -68,7 +68,7 @@ resource "aws_instance" "hadoop_master" {
 resource "aws_instance" "hadoop_workers" {
   count         = 3
   ami           = data.aws_ami.ubuntu.id
-  instance_type = "t3.small"
+  instance_type = "t3.medium"
   key_name      = "vockey" 
   vpc_security_group_ids = [aws_security_group.hadoop_sg.id]
   

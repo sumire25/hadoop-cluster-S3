@@ -6,7 +6,9 @@
             "Effect": "Allow",
             "Principal": {
                 "AWS": [
-                    "arn:aws:iam::463378593166:role/LabRole"
+                    "arn:aws:iam::463378593166:role/LabRole",
+                    "arn:aws:iam::468107211960:role/LabRole",
+                    "arn:aws:iam::685054689609:role/LabRole"
                 ]
             },
             "Action": [
